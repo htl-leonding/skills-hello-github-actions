@@ -1,0 +1,1 @@
+contains(fromJSON('["OWNER","COLLABORATOR"]'), github.event.comment.author_association)
